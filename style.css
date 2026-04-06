@@ -1,0 +1,67 @@
+
+/* couleur de fond et principale*/
+:root {
+    --red: #9959a1;
+    --blue: #7caad4;
+    --gold: #b2945e;
+}
+
+
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* color couverture */
+.book-cover {
+    width: 400px;
+    height: 600px;
+    background-color: var(--red);
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+/* centrer texte et color*/
+.center{
+    background-color: var(--blue);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    color: white;
+}
+
+header {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* titre principale */
+.title {
+    display: flex;
+    flex-direction: column;
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--gold);
+    line-height: 1.1;
+}
+
+/* sous titre */
+.sous-title {
+    color: var(--red);
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* bas de page */
+footer {
+    letter-spacing: 5px;
+    font-size: 0.8rem;
+}
